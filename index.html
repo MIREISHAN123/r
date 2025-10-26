@@ -1,0 +1,19 @@
+<html>
+    <body>
+        <h1>JS Datatype, let keyword and loops</h1>
+        <p id="result"></p>
+        <script>
+            var i;
+            var text = " ";
+            {
+                let i = 0;
+                while (i<10){
+                    text += "the values inside the block: " + i + "<br>";
+                    i++;
+                }
+                document.getElementById("result").innerHTML = text;
+            }
+            document.write("the value of i outside the block is: " +i);
+        </script>
+    </body>
+</html>
